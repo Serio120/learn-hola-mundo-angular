@@ -1,6 +1,7 @@
 # Hola Mundo Angular
 
-![img](../../assets/clase22/angular.png)
+<img width="2560" height="800" alt="image" src="https://github.com/user-attachments/assets/d4a91959-c9fb-4880-bc1b-5b2c75c73dd5" />
+
 
 Vamos a seguir los siguientes pasos: 
 
