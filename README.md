@@ -1,2 +1,53 @@
-# learn-hola-mundo-angular
-Repositorio con las indicaciones más básicas para crear un proyecto angular
+# Hola Mundo Angular
+
+![img](../../assets/clase22/angular.png)
+
+Vamos a seguir los siguientes pasos: 
+
+## 1. Instalar Node
+
+[enlace](https://nodejs.org/en/download)
+
+## 2. Comprobar la versiones de Node y npm 
+
+```
+# Verify the Node.js version:
+node -v # Should print "v22.21.0".
+
+# Verify npm version:
+npm -v # Should print "10.9.4".
+
+```
+
+## 3. Instalar Angular CLI
+
+```
+npm install -g @angular/cli
+
+```
+
+## 4. Crear un nuevo proyecto Angular
+
+```
+ng new hola-mundo-angular
+
+```
+
+## 5. Acceder al proyecto
+
+```
+cd hola-mundo-angular
+```
+
+## 6. Ejecutar la aplicación
+
+```
+ng serve
+```
+
+## 7. Ver en el navegador
+
+```
+http://localhost:4200
+
+```
